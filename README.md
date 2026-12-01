@@ -179,4 +179,3 @@ Live smoke on the same date, 4 kW reference case at 500 sq ft / ₹4,000 bill:
 
 ## License
 
-MIT.
